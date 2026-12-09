@@ -1,7 +1,7 @@
 Hey there! I'm Aslan 👋
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Backend+Developer;Computer+Science+Student;Always+Learning+Something+New!" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Backend+Developer;Computer+Science+Student;Almost+Always+Learning+Something+New!" alt="Typing animation" />
 </p>
 
 ## About Me
@@ -10,7 +10,7 @@ Hey there! I'm Aslan 👋
 - Interested in Software Engineering, especially Backend and Full-Stack Development.
 - Currently improving my programming and problem-solving skills.
 - Enjoy learning new technologies and building projects.
-- Always looking for opportunities to learn and gain practical experience.
+- Almost Always looking for opportunities to learn and gain practical experience.
 
 ## Languages & Technologies
 
