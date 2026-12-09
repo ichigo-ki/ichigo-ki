@@ -5,89 +5,62 @@ Aspiring Backend Developer | Computer Science Student
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Backend+Developer;Computer+Science+Student;Always+Learning+Something+New!" alt="Typing animation" />
 </p>
 
-About Me
+### Aspiring Backend Developer | Computer Science Student
 
-I'm a Computer Science student at the University of Central Asia with an interest in software development. I enjoy learning new technologies, improving my programming skills, and working on projects that help me gain practical experience.
+## About Me
 
-Interested in Backend and Full-Stack Development.
-Currently exploring different programming languages and frameworks.
-Enjoy solving problems and learning through practice.
-Always looking for opportunities to improve and build something new.
-Tech Stack
-Programming Languages
+- Computer Science student at the University of Central Asia.
+- Interested in Full-Stack Development and Software Engineering.
+- Currently improving my programming and problem-solving skills.
+- Enjoy learning new technologies and building projects.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,php,js" />
+## Languages & Technologies
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,php,html,css,js,django,laravel,mysql,postgres,git,github,vscode" />
 </p>
 
-Python (Learning)
-Java (Learning)
-PHP (Learning)
-JavaScript (Learning)
-Web Development
+### Programming Languages
+- Python (Learning)
+- Java (Learning)
+- PHP (Learning)
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,django,laravel" />
-</p>
+### Web Development
+- HTML (Learning)
+- CSS (Learning)
+- JavaScript (Learning)
 
-HTML & CSS
-Django
-Laravel
-Databases
+### Databases
+- MySQL (Learning)
+- PostgreSQL (Learning)
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
+### Tools & Technologies
+- Git (Learning)
+- GitHub
+- VS Code
+- IntelliJ IDEA
+- Laragon (Learning)
 
-MySQL
-PostgreSQL
-Tools & Software
+## Currently Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
-</p>
+- Object-Oriented Programming(OOP)
+- Frontend Development
+- Backend Development
+- JavaScript
+- Database Management
+- Problem-Solving & Data Structures
 
-Git & GitHub
-Visual Studio Code
-IntelliJ IDEA
-Laragon
-Currently Learning
-Object-Oriented Programming (OOP)
-Backend Development
-Frontend Development
-Database Management
-Data Structures and Algorithms
-Problem-Solving
-My Projects
-Completed Projects
+## Projects
 
-Python Web Parser
+### Completed
+- **Python Web Parser** — An automated job vacancy scraper and data processor developed using Python. It extracts job postings from HeadHunter.kg and outputs them to the console or a CSV file.
+- **Student Management System** — A Java-based student management system developed as part of my coursework.
 
-A Python-based tool that collects job vacancies from HeadHunter.kg and processes the results. It can display the collected data in the console or save it to a CSV file.
+### Currently Working On
+- **Student Shop** — Developing a web-based student shopping platform using Python, Django, and Object-Oriented Programming (OOP) principles as part of my coursework.
+- **Medical Clinic Management System** — Developing a web-based hospital management system using PHP, Laravel, and modern web technologies as part of my Web and Internet Technologies coursework.
 
-Student Management System
-
-A Java-based project developed as part of my coursework, focused on managing student information.
-
-Projects in Progress
-
-Student Shop
-
-A web-based shopping platform for students, developed using Python and Django as part of my coursework.
-
-Medical Clinic Management System
-
-A web-based clinic management system built with PHP and Laravel as part of my Web and Internet Technologies coursework.
-
-Goals
-Improve my backend development skills.
-Gain more experience with databases and web technologies.
-Build more personal and academic projects.
-Become a better problem-solver and software developer.
-Contact
-GitHub: @ichigo-ki
-Telegram: @nafame
-
-<p align="center">
 Thanks for visiting my profile!
 </p>
