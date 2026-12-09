@@ -10,7 +10,7 @@ Hey there! I'm Aslan 👋
 - Interested in Software Engineering, especially Backend and Full-Stack Development.
 - Currently improving my programming and problem-solving skills.
 - Enjoy learning new technologies and building projects.
-- Almost Always looking for opportunities to learn and gain practical experience.
+- Almost always looking for opportunities to learn and gain practical experience.
 
 ## Languages & Technologies
 
