@@ -7,9 +7,10 @@ Hey there! I'm Aslan 👋
 ## About Me
 
 - Computer Science student at the University of Central Asia.
-- Interested in Full-Stack Development and Software Engineering.
+- Interested in Software Engineering, especially Backend and Full-Stack Development.
 - Currently improving my programming and problem-solving skills.
 - Enjoy learning new technologies and building projects.
+- Always looking for opportunities to learn and gain practical experience.
 
 ## Languages & Technologies
 
